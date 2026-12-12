@@ -1,0 +1,1 @@
+Read AGENTS.md for project decisions. This is a dependency-free static HTML/CSS preview. Open index.html directly or run python3 -m http.server. Home concepts share style.css and four supporting pages. Edit the HTML directly.
