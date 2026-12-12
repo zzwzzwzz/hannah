@@ -1,1 +1,1 @@
-Read AGENTS.md for project decisions. This is a dependency-free static HTML/CSS preview. Open index.html directly or run python3 -m http.server. Home concepts share style.css and four supporting pages. Edit the HTML directly.
+Read AGENTS.md for project decisions. The five-page website uses static HTML, style.css and lab.css. Open index.html directly or run python3 -m http.server. GitHub Pages serves the main site. The legacy studio and journal URLs redirect to Home.
